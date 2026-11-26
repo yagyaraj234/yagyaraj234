@@ -7,7 +7,7 @@ I build things from scratch, mostly AI products and developer tools. Backend and
 ## What I'm Up To
 
 - **[WaveMaker](https://wavemaker.com)** (now): I work on the engine that turns low-code apps into real React/Next.js codebases, including one-click Angular-to-React migration and a way for teams to plug in their own components.
-- **Rava.ai** (2024): First engineer. I took the product from zero to production and handled all of it: the Next.js frontend, Node services, the RAG pipeline, LLM job queues, billing, and deployments on GCP.
+- **Rava.ai** (2024): Founding engineer. I took the product from zero to production and handled all of it: the Next.js frontend, Node services, the RAG pipeline, LLM job queues, billing, and deployments on GCP.
 
 ## Projects
 
